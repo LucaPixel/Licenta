@@ -1,0 +1,5 @@
+Run python backend/check.py
+Process completed with exit code 0
+Run npm --prefix ui run build
+src/order.ts(1,19): error TS2307: Cannot find module 'zod' or its corresponding type declarations.
+Process completed with exit code 2

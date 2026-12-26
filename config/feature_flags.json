@@ -1,0 +1,16 @@
+{
+  "strategies": {
+    "execution_relevance": true,
+    "missing_information": false
+  },
+  "execution": {
+    "use_distance": true,
+    "use_status": true,
+    "use_multiple_origins_bonus": true
+  },
+  "missing_information": {
+    "use_declaration_detection": true,
+    "use_usage_detection": true,
+    "use_inconsistency_detection": true
+  }
+}

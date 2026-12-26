@@ -1,0 +1,7 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. PAYROLL.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       COPY "employee.cpy".
+       PROCEDURE DIVISION.
+           STOP RUN.

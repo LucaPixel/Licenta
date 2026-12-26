@@ -1,0 +1,29 @@
+{
+  "weights": {
+    "missing_declaration": 1,
+    "alternative_declaration": 0.9,
+    "installation_reference": 0.8,
+    "active_declaration": 0.8,
+    "usage": 0.6,
+    "text_mention": 0.1
+  },
+  "module_packages": {
+    "PIL": "Pillow",
+    "yaml": "PyYAML",
+    "sklearn": "scikit-learn",
+    "cv2": "opencv-python"
+  },
+  "execution_share": 0.5,
+  "java_packages": {
+    "com.fasterxml.jackson.databind": "com.fasterxml.jackson.core:jackson-databind",
+    "org.junit.jupiter.api": "org.junit.jupiter:junit-jupiter-api",
+    "org.apache.commons.lang3": "org.apache.commons:commons-lang3",
+    "org.springframework.web": "org.springframework:spring-web"
+  },
+  "dotnet_packages": {
+    "Newtonsoft": "Newtonsoft.Json",
+    "Newtonsoft.Json": "Newtonsoft.Json",
+    "Dapper": "Dapper",
+    "Microsoft.EntityFrameworkCore": "Microsoft.EntityFrameworkCore"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "ignore_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "node_modules",
+    ".pytest_cache"
+  ],
+  "ignore_files": [
+    ".env",
+    ".env.*",
+    "*.pem",
+    "*.key"
+  ],
+  "file_types": {
+    "workflow": [
+      ".github/workflows/*.yml",
+      ".github/workflows/*.yaml",
+      "Jenkinsfile",
+      ".gitlab-ci.yml"
+    ],
+    "dependency": [
+      "requirements*.txt",
+      "pyproject.toml",
+      "pom.xml",
+      "*-pom.xml",
+      "*.csproj",
+      "*.sln",
+      "package.json",
+      "package-lock.json",
+      "Directory.Packages.props",
+      "requirements*.in",
+      "build.gradle",
+      "build.gradle.kts"
+    ],
+    "docker": [
+      "Dockerfile",
+      "Dockerfile.*",
+      ".dockerignore",
+      "*.Dockerfile"
+    ],
+    "test": [
+      "test_*.py",
+      "*_test.py",
+      "*Test.java",
+      "*Tests.cs",
+      "*.test.js",
+      "*.test.ts",
+      "*.spec.ts",
+      "*.spec.js"
+    ],
+    "source": [
+      "*.py",
+      "*.java",
+      "*.cs",
+      "*.js",
+      "*.ts",
+      "*.mjs",
+      "*.cjs",
+      "*.jsx",
+      "*.tsx",
+      "*.c",
+      "*.cpp",
+      "*.go",
+      "*.cob",
+      "*.sh",
+      "*.bat",
+      "*.ps1"
+    ]
+  },
+  "default_type": "other",
+  "relevant_types": {
+    "dependency_error": [
+      "dependency",
+      "workflow"
+    ],
+    "syntax_error": [
+      "source"
+    ],
+    "test_failure": [
+      "test",
+      "source"
+    ],
+    "docker_build_error": [
+      "docker",
+      "workflow"
+    ],
+    "environment_error": [
+      "workflow"
+    ],
+    "network_error": [
+      "workflow"
+    ],
+    "permission_error": [
+      "workflow",
+      "docker"
+    ]
+  },
+  "execution_relevance": {
+    "alpha": 0.5,
+    "bonus_weight": 0.25,
+    "status_weights": {
+      "failed": 1,
+      "unknown": 0.5,
+      "success": 0.25
+    }
+  },
+  "weights": {
+    "affected": 40,
+    "relevant_type": 30,
+    "referenced": 25,
+    "changed": 20,
+    "keyword_match": 10
+  }
+}

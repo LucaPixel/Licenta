@@ -1,0 +1,6 @@
+{
+  "name": "orders",
+  "private": true,
+  "scripts": { "start": "node src/app.js" },
+  "dependencies": {}
+}

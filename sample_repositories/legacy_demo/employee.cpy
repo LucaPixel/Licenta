@@ -1,0 +1,1 @@
+       01 EMPLOYEE-ID PIC 9(6).

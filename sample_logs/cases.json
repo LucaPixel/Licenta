@@ -1,0 +1,66 @@
+{
+  "python": {
+    "repo": "demo",
+    "log": "execution.log",
+    "technology": "python",
+    "a_file": "src/app.py",
+    "b_file": "requirements.txt",
+    "mismatch": true
+  },
+  "declared": {
+    "repo": "demo",
+    "log": "declared.log",
+    "technology": "python",
+    "a_file": "requirements.txt",
+    "b_file": "requirements-dev.txt",
+    "mismatch": false
+  },
+  "maven": {
+    "repo": "maven_demo",
+    "log": "maven.log",
+    "technology": "maven",
+    "a_file": "src/main/java/demo/App.java",
+    "b_file": "pom.xml",
+    "mismatch": true
+  },
+  "dotnet": {
+    "repo": "dotnet_demo",
+    "log": "dotnet.log",
+    "technology": "dotnet",
+    "a_file": "Core/Core.csproj",
+    "b_file": "Api/Api.csproj",
+    "mismatch": true
+  },
+  "node": {
+    "repo": "node_demo",
+    "log": "node.log",
+    "technology": "node",
+    "a_file": "src/router.js",
+    "b_file": "package.json",
+    "mismatch": true
+  },
+  "docker": {
+    "repo": "docker_demo",
+    "log": "docker.log",
+    "technology": "docker",
+    "a_file": "service/settings.json",
+    "b_file": "infra/Dockerfile",
+    "mismatch": true
+  },
+  "legacy": {
+    "repo": "legacy_demo",
+    "log": "legacy.log",
+    "technology": "generic",
+    "a_file": "payroll.cob",
+    "b_file": "build.bat",
+    "mismatch": true
+  },
+  "mixed": {
+    "repo": "mixed_demo",
+    "log": "mixed.log",
+    "technology": "node",
+    "a_file": "ui/src/index.ts",
+    "b_file": "ui/package.json",
+    "mismatch": true
+  }
+}

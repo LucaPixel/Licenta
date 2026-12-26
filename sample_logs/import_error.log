@@ -1,0 +1,6 @@
+Run python -m pytest
+Traceback (most recent call last):
+  File "src/app.py", line 2, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+##[error]Process completed with exit code 1
